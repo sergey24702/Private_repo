@@ -13,11 +13,11 @@ class Program
         int[,] B = new int[colsA, colsB];
         for (int i = 0; i < rowsA; i++)
             for (int j = 0; j < colsA; j++)
-                A[i, j] = rand.Next(0, 30);
+                A[i, j] = rand.Next(100, 300);
 
         for (int i = 0; i < colsA; i++)
             for (int j = 0; j < colsB; j++)
-                B[i, j] = rand.Next(0, 30);
+                B[i, j] = rand.Next(100, 300);
 
         // Умножение: C = A * B (rowsA x colsB)
         int[,] C = MultiplyMatrices(A, B);
